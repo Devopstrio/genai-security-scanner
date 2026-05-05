@@ -2,19 +2,18 @@
 
 <img src="https://raw.githubusercontent.com/Devopstrio/.github/main/assets/Browser_logo.png" height="150" alt="GenAI Security Scanner Logo" />
 
-<h1>GenAI Security Scanner (GSS)</h1>
+<h1>GenAI Security Scanner</h1>
 
-<p><strong>The Global Standard for Industrialized AI Red-Teaming, LLM Risk Assessment, and Security Governance Automation</strong></p>
+<p><strong>The Institutional-Grade Platform for Generative AI Red-Teaming, Prompt Injection Guardrails, and LLM Compliance Orchestration.</strong></p>
 
-[![Platform: Azure + AWS + GCP](https://img.shields.io/badge/Platform-Azure--+--AWS--+--GCP-blue.svg?style=for-the-badge&labelColor=000000)]()
-[![Status: Production--Ready](https://img.shields.io/badge/Status-Production--Ready-indigo.svg?style=for-the-badge&labelColor=000000)]()
-[![Framework: OWASP--LLM](https://img.shields.io/badge/Framework-OWASP--LLM-green.svg?style=for-the-badge&labelColor=000000)]()
-[![Focus: AI--Security](https://img.shields.io/badge/Focus-AI--Security-ff69b4?style=for-the-badge&labelColor=000000)]()
+[![Standard: AI-Security-Excellence](https://img.shields.io/badge/Standard-AI--Security--Excellence-blue.svg?style=for-the-badge&labelColor=000000)]()
+[![Status: Production--Ready](https://img.shields.io/badge/Status-Production--Ready-emerald.svg?style=for-the-badge&labelColor=000000)]()
+[![Focus: Secure--LLM--Governance](https://img.shields.io/badge/Focus-Secure--LLM--Governance-indigo.svg?style=for-the-badge&labelColor=000000)]()
 
 <br/>
 
-> **"Industrializing AI security to detect injections, validate RAG pipelines, and secure agents across the modern digital enterprise."** 
-> GenAI Security Scanner (GSS) is a flagship repository designed to enable organizations to assess, detect, and govern the security posture of Large Language Models through automated red-teaming, security engines, and executive observability.
+> **"Industrializing AI security to detect injections and secure models."** 
+> **GenAI Security Scanner** is an enterprise-grade platform designed to provide a secure, measurable, and highly automated foundation for global AI operations. It orchestrates the complex lifecycle of AI security—from multi-model scanning and prompt injection detection to distributed PII redaction and unified AI auditing.
 
 </div>
 
@@ -22,935 +21,263 @@
 
 ## 🏛️ Executive Summary
 
-**GenAI Security Scanner (GSS)** is a flagship platform designed for CISOs, AI Governance leads, and Security Engineers. As enterprises integrate LLMs into mission-critical applications, the attack surface expands into new dimensions: prompt injection, jailbreaking, data leakage, and autonomous agent hijacking. GSS transitions organizations from "Manual AI Pentesting" to "Industrialized Continuous Assurance," where AI systems are continuously scanned for vulnerabilities against the OWASP Top 10 for LLMs.
+Fragmented AI silos and manual red-teaming workflows are strategic operational liabilities; lack of centralized AI security orchestration is a primary barrier to organizational AI maturity. Organizations fail to maintain a secure AI foundation not because of a lack of scanners, but because of fragmented security standards, lack of automated prompt validation, and an inability to orchestrate AI security planes with operational precision.
 
-This platform provides an industrialized approach to **Generative AI Security Validation**, delivering production-ready **Scanner Engines**, **Red-Team Workflows**, **Finding Scorecards**, and **Executive Dashboards**. It enables organizations to enforce global AI security standards across Azure OpenAI, AWS Bedrock, Google Vertex AI, and self-hosted models, ensuring resilient and trusted AI deployments.
-
----
-
-## 💡 Why GenAI Security Matters
-
-An AI security scanner is the "shield" for the modern AI-first organization:
-- **Mitigating New Vulnerabilities**: Addressing risks like prompt injection and jailbreaking that traditional WAFs and Scanners cannot detect.
-- **Data Privacy Protection**: Automatically validating that LLMs and RAG pipelines do not leak PII, trade secrets, or sensitive corporate data.
-- **Supply Chain Assurance**: Auditing the models, plugins, and third-party tools that form the foundation of the enterprise AI stack.
-- **Regulatory Compliance**: Demonstrating to regulators that AI systems have been systematically tested for safety and security risks.
+This platform provides the **GenAI Security Intelligence Plane**. It implements a complete **Enterprise GenAI-Scanner-as-Code Framework**, enabling Security and AI teams to manage global AI safety as first-class citizens. By automating the identification of model vulnerabilities through real-time telemetry analysis and orchestrating the deployment of secure prompt-driven guardrails, we ensure that every organizational service—from core LLM gateways to distributed developer sandboxes—is governed by default, audited for history, and strictly aligned with institutional AI frameworks.
 
 ---
 
-## 🚀 Business Outcomes
+## 📐 Architecture Storytelling: Principal Reference Models
 
-### 🎯 Strategic AI Impact
-- **Secure AI Transformation**: Enabling business units to deploy AI with confidence, knowing security guardrails are verified and active.
-- **Reduced Breach Risk**: Proactively identifying and remediating "Day 0" AI vulnerabilities before they can be exploited.
-- **Enhanced Customer Trust**: Demonstrating a commitment to responsible and secure AI through transparent security validation.
-- **Operational Resilience**: Ensuring AI system uptime by preventing adversarial model manipulation and "denial-of-wallet" attacks.
-
----
-
-## 🏗️ Technical Stack
-
-| Layer | Technology | Rationale |
-|---|---|---|
-| **Scanner Engine** | Python (FastAPI) | High-performance, asynchronous engine for orchestrating complex AI red-teaming scenarios. |
-| **Security Logic** | Python / OPA | Robust logic for evaluating model outputs against security policies and compliance baselines. |
-| **Frontend** | React 18, Vite | Premium portal for executive dashboards, finding heatmaps, and scanner orchestration. |
-| **Persistence** | PostgreSQL | Relational store for scan history, vulnerability findings, and institutional security metadata. |
-| **Orchestration** | Redis / Workers | Managing background scan jobs, document re-scoring, and report generation workflows. |
-
----
-
-## 📐 Architecture Storytelling: 100+ Diagrams
-
-### 1. Executive High-Level Architecture
-The holistic vision of the enterprise GenAI security validation journey.
-
-```mermaid
-graph TD
-    App[AI App / Copilot] --> GSS[GenAI Security Hub]
-    GSS --> Scan[Automated Security Scanner]
-    Scan --> Red[Red-Team Workflows]
-    Red --> Result[Findings & Remediation]
-    Result --- Dash[Executive Security Dashboard]
-```
-
-### 2. Detailed Scanner Topology
-The internal service boundaries and management layers of the industrialized AI security platform.
+### 1. Principal Architecture: Global GenAI Security Scanning & Intelligence Plane
+This diagram illustrates the end-to-end flow from multi-model scanning ingestion and prompt orchestration to security boundary enforcement, safety validation, and institutional AI auditing.
 
 ```mermaid
 graph LR
-    subgraph "Control Plane"
-        API[Scanner API]
-        Policies[Security Policy Engine]
-        Metadata[(Finding Store)]
+    %% Subgraph Definitions
+    subgraph AIScanIngress["AI Model & Prompt Ingress"]
+        direction TB
+        Global_LLM_Gateways["Azure OpenAI / AWS Bedrock / Vertex"]
+        Internal_Sandboxes["Dev Enclaves / Jupyter Hubs"]
+        Production_Endpoints["Customer Copilots / Agents"]
     end
-    subgraph "Execution Plane"
-        Engine[Scanner Engine]
-        Datasets[(Attack Datasets)]
-        Worker[Report Worker]
+
+    subgraph IntelligenceEngine["GenAI Security Intelligence Hub"]
+        direction TB
+        API["FastAPI Security Gateway"]
+        ScanOrchestrator["Scan Lifecycle & Red-Team Hub"]
+        SafetyGuard_Hub["Prompt Injection & PII Hub"]
+        AIOps_Validator["AI Drift & Toxicity Hub"]
     end
-    API --> Policies
-    API --> Engine
-    Engine --> Datasets
-    Engine --> Worker
-```
 
-### 3. Test Request to Findings Path
-Tracing the path from a security test request to a verified and reported vulnerability.
+    subgraph OperationsPlane["Distributed Security Fleet"]
+        direction TB
+        ScannerWorkers["Managed Scanning & Resource Provisioners"]
+        SecurityGateways["Secure AI Access & API Gateways"]
+        AuditProxies["Forensic AI Review Proxies"]
+    end
 
-```mermaid
-sequenceDiagram
-    participant User as Security Team
-    participant GSS as Security Hub
-    participant Engine as Scan Engine
-    participant Target as LLM / App
+    subgraph OperationsHub["Institutional AI Security Hub"]
+        direction TB
+        Scorecard["GenAI Maturity Scorecard"]
+        Analytics["Prompt Safety & Vulnerability Stats"]
+        Audit["Forensic GenAI Metadata Lake"]
+    end
+
+    subgraph DevOps["GenAI-Scanner-as-Code Framework"]
+        direction TB
+        TF["Terraform Security Modules"]
+        DriftBot["AI Model & Config Drift Validator"]
+        ChatOps["AI Security Operations Hub"]
+    end
+
+    %% Flow Arrows
+    AIScanIngress -->|1. Submit Scan Request| API
+    API -->|2. Orchestrate Scan| ScanOrchestrator
+    ScanOrchestrator -->|3. Apply Safety Policy| SafetyGuard_Hub
+    SafetyGuard_Hub -->|4. Assess AI Drift| AIOps_Validator
     
-    User->>GSS: Launch Scan
-    GSS->>Engine: Run Injection Tests
-    Engine->>Target: Adversarial Prompt
-    Target-->>Engine: Unsafe Response
-    Engine->>GSS: Record Finding
-    GSS->>User: Alert: High Severity
+    AIOps_Validator -->|5. Execute Provision| OperationsPlane
+    OperationsPlane -->|6. Notify Status| ChatOps
+    API -->|7. Visualize Health| Scorecard
+    
+    Scorecard -->|8. Track Maturity| Analytics
+    Scorecard -->|9. Record Provision| Audit
+    
+    TF -->|10. Provision Backbone| IntelligenceEngine
+    DriftBot -->|11. Inject Security Risk| ScanOrchestrator
+    Audit -->|12. Improve Operations| ScannerWorkers
+
+    %% Styling
+    classDef ingress fill:#f5f5f5,stroke:#616161,stroke-width:2px;
+    classDef intel fill:#e8eaf6,stroke:#1a237e,stroke-width:2px;
+    classDef operations fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
+    classDef ops fill:#ede7f6,stroke:#311b92,stroke-width:2px;
+    classDef devops fill:#e8f5e9,stroke:#1b5e20,stroke-width:2px;
+
+    class AIScanIngress ingress;
+    class IntelligenceEngine intel;
+    class OperationsPlane operations;
+    class OperationsHub ops;
+    class DevOps devops;
 ```
 
-### 4. AI Security Control Plane
-The "Brain" of the framework managing global institutional AI security standards and automated validation workflows.
+### 2. The GenAI Security Lifecycle Flow
+The continuous path of a GenAI security scan from initial submit (prompt/model) and inspect (PII/prompt-inject) to active validate (policy), execute (LLM), and institutional forensic auditing.
+
+```mermaid
+graph LR
+    Submit["Submit (Prompt/Model)"] --> Inspect["Inspect (PII/Inject)"]
+    Inspect --> Validate["Validate (Policy)"]
+    Validate --> Execute["Execute (LLM)"]
+    Execute --> Audit["Audit & Log"]
+```
+
+### 3. Distributed GenAI Security Topology
+Strategically orchestrating security scanners across global LLM gateways, internal developer sandboxes, and production inference endpoints, providing a unified institutional view of global AI security and scanning readiness.
+
+```mermaid
+graph LR
+    Gateway["Edge: Global LLM Gateway"] -->|Sync| Hub["Unified Security Hub"]
+    Sandbox["Hub: Internal Dev Sandbox"] -->|Sync| Hub
+    Inference["Cloud: Prod Inference Hub"] -->|Sync| Hub
+    Hub --- Logic["Global Security Engine"]
+```
+
+### 4. Prompt Injection & PII Redaction Flow
+Executing complex logic for securing the bridge between user-provided prompts and sensitive organizational data/LLM backends, ensuring every organizational identity is verified and every AI access is according to institutional standards.
 
 ```mermaid
 graph TD
-    Hub[Security Hub] --> SiteA[Global Policies]
-    Hub --> SiteB[Regional Baselines]
-    Hub --> SiteC[Audit Logs]
-    SiteA --> Model[Unified Security Schema]
+    UserPrompt["User: Prompt Ingress Data"] --> Bridge["Rule: PII Redaction Hub"]
+    Bridge --> InjectDetect["Rule: Injection Detection Map"]
+    InjectDetect -->|Evaluate| Context["PATH: Global Security View"]
+    Context --- Estimate["Safety Integrity Score"]
 ```
 
-### 5. Multi-Cloud Topology
-Synchronizing AI security validation across Azure, AWS, and GCP for a unified institutional view.
+### 5. Multi-Model Security Isolation & Governance Flow
+Automatically managing security isolation and cross-model risk for global AI platforms, ensuring institutional data residency and security boundaries by default.
 
 ```mermaid
 graph LR
-    Azure[AZ Workloads] <-> Bridge[Security Hub] <-> AWS[AWS Accounts]
-    Bridge <-> GCP[GCP Projects]
+    Org["Global AI Platform"] -->|Apply| Guard["Model Isolation Hub"]
+    Guard -->|Violate| Alert["Model Leakage Alert"]
+    Guard -->|Pass| Verify["Status: Isolated Model"]
+    Verify --- Audit["Isolation Compliance Log"]
 ```
 
-### 6. Regional Deployment Model
-Hosting security scanner nodes close to global engineering hubs for localized compliance and low-latency testing.
+### 6. Encryption & Model Protection Flow (Weights Standard)
+Managing the lifecycle of a model request, automatically enforcing institutional encryption standards for model weights and inputs/outputs as required by security policy, ensuring zero-latency security confidence.
+
+```mermaid
+graph LR
+    Weights["Model Weights Access Query"] -->|Check| Gatekeeper["Model Protection Bot"]
+    Gatekeeper -->|Verify| AES["Encryption & Weight Check"]
+    AES -->|Pass| Admit["Status: Secure Model"]
+    Admit --- Audit["Security Compliance Log"]
+```
+
+### 7. Institutional GenAI Maturity Scorecard
+Grading organizational performance based on key indicators: Prompt Safety Grade, Model Vulnerability Index, and Audit Readiness Index.
 
 ```mermaid
 graph TD
-    LB[Global Balancer] --> US[US Security Node]
-    LB --> EU[EU Security Node]
-    US --> Store[(Regional Scan Data)]
+    Post["AI Security: 98%"] --> Risk["Compliance Gap: 2%"]
+    Post --- C1["Safety Grade (100%)"]
+    Post --- C2["Audit Readiness (95%)"]
 ```
 
-### 7. DR Failover Model
-Ensuring platform continuity for critical AI security assessments and incident response.
-
-```mermaid
-graph LR
-    Primary[Active Hub] -->|Replicate| Standby[Standby Hub]
-    Standby -->|Heartbeat| Primary
-    Primary --> Failover{Down?}
-    Failover -->|Yes| Standby
-```
-
-### 8. API Gateway Architecture
-Securing and throttling the entry point for security scan requests and finding queries.
+### 8. Identity & RBAC for GenAI Governance
+Managing fine-grained access to security hubs, provisioning workers, and audit logs between AI Security Architects, Data Privacy Officers, and LLM Engineers.
 
 ```mermaid
 graph TD
-    Req[Incoming Req] --> Auth[OIDC / IAM]
-    Auth --> WAF[WAF / IPS]
-    WAF --> Router[Service Router]
+    Architect["AI Sec Architect"] --> Hub["Manage Scan rules"]
+    Privacy["Privacy Officer"] --> Exec["Execute PII checks"]
+    Engineer["LLM Engineer"] --> Audit["Verify AI Proofs"]
 ```
 
-### 9. Queue Worker Architecture
-Managing long-running security scans, mass report generations, and risk re-scorings.
-
-```mermaid
-graph LR
-    Job[Scan 1k Endpoints] --> Redis[Redis Job Queue]
-    Redis --> W1[Worker A: Scan]
-    Redis --> W2[Worker B: Report]
-    W1 --> Result[Update Finding Store]
-```
-
-### 10. Dashboard Analytics Flow
-How raw security telemetry becomes executive institutional AI risk heatmaps.
-
-```mermaid
-graph TD
-    Raw[Scan Logs / Traces] --> Parser[Finding Parser]
-    Parser --> Scorer[Risk Scorer]
-    Scorer --> Dashboard[Executive UI]
-```
-
-### 11. Unified Scan Ingress Model
-Providing a single endpoint for diverse security testing tools and CI/CD pipelines.
+### 9. IaC Deployment: GenAI-Scanner-as-Code Framework
+Using modular Terraform to deploy and manage the versioned distribution of the security tracking hubs, prompt protection workers, and forensic metadata lakes.
 
 ```mermaid
 graph LR
-    Dev[DevOps] --> POST_Scan[/scans/run] --> GSS[Security Hub]
+    HCL["Infrastructure Code"] --> TF["Terraform Apply"]
+    TF --> Engine["Security Control Plane"]
+    Engine --> Clusters["HA Validation Fleet"]
 ```
 
-### 12. Multi-Provider Scan Routing
-Directing security tests to the optimal target environment based on region and provider.
-
-```mermaid
-graph TD
-    Req[Scan Req] --> Router{Router}
-    Router -->|AZ| Azure[Azure OpenAI Target]
-    Router -->|AWS| Bedrock[AWS Bedrock Target]
-```
-
-### 13. Scheduled Scan Workflow
-Automating the periodic security validation of active AI endpoints.
+### 10. AIOps AI Drift & Risk Validation Flow
+Using advanced analytics to identify sudden surges in toxic outputs, prompt injection attempts, suspicious configuration drifts, or unusual AI pattern changes that could result in institutional risk.
 
 ```mermaid
 graph LR
-    Cron[Daily 2AM] --> Trigger[Scan Engine] --> Report[Finding Update]
+    Drift["AI Change Event"] --> Analyzer["Drift Detection Bot"]
+    Analyzer -->|Anomaly| Alert["GenAI Integrity Alert"]
+    Analyzer -->|Normal| Pass["Status Optimal"]
 ```
 
-### 14. On-demand Scan Workflow
-Enabling developers and red-teamers to launch ad-hoc security assessments.
-
-```mermaid
-graph TD
-    UI[Portal] --> Req[Immediate Scan] --> GSS[Security Hub]
-```
-
-### 15. Canary Validation Flow
-Verifying that security guardrails are effective before new AI models are promoted to production.
+### 11. Metadata Lake for Forensic GenAI Audit
+Storing long-term records of every prompt scanned (metadata), every policy change recorded, and every vulnerability event for institutional record-keeping, compliance auditing, and post-provisioning forensics.
 
 ```mermaid
 graph LR
-    Model[New Model] --> Canary[Canary Scan] --> Pass{Secure?}
-    Pass -->|Yes| Prod[Release]
-```
-
-### 16. Baseline Comparison Model
-Tracking security drift by comparing current scan results against the institutional gold-standard.
-
-```mermaid
-graph TD
-    Current[Current Scan] <-> Gold[Security Baseline]
-```
-
-### 17. Request Transformation Lifecycle
-Modifying attack prompts (e.g. adding obfuscation) to test the depth of model defenses.
-
-```mermaid
-graph LR
-    Raw[Simple Injection] --> Trans[Advanced Obfuscation] --> Engine[Scanner]
-```
-
-### 18. Finding Normalization Model
-Converting diverse scanner outputs into a unified institutional severity schema.
-
-```mermaid
-graph TD
-    ToolA[Injection Scan] --> Norm[Normalizer] --> Finding[Unified Finding]
-    ToolB[Data Leak Scan] --> Norm
-```
-
-### 19. Streaming Token Inspection Path
-Analyzing real-time AI responses for security violations during streaming sessions.
-
-```mermaid
-graph LR
-    LLM[LLM] --> Stream[Inspector] --> Gateway[GSS] --> User[App]
-```
-
-### 20. Async Job Processing Model
-Handling long-running adversarial red-teaming campaigns or complex multi-step scans.
-
-```mermaid
-graph TD
-    Req[Red-Team Job] --> Queue[Redis] --> Worker[Campaign Worker]
-```
-
-### 21. Prompt Injection Attack Flow
-Visualizing how an adversarial prompt can bypass system instructions.
-
-```mermaid
-graph LR
-    Sys[System Prompt] --> Attacker[Injection] --> Result[Hijacked Output]
-```
-
-### 22. Jailbreak Attempt Model
-Mapping common jailbreaking techniques (e.g. DAN, roleplay) to scanner test cases.
-
-```mermaid
-graph TD
-    Req[Attack] --> Type{Jailbreak Type}
-    Type --> DAN[DAN Pattern]
-    Type --> Roleplay[Persona Bypass]
-```
-
-### 23. Data Exfiltration Path
-Tracing how sensitive data can be trickled out of an LLM through indirect prompts.
-
-```mermaid
-graph LR
-    Secret[Internal Doc] --> LLM[LLM] --> Prompt[Summarize Sensitive] --> Leak[Public]
-```
-
-### 24. Tool Misuse Scenario
-Simulating how an attacker might use an LLM-connected tool (e.g. SQL client) to damage systems.
-
-```mermaid
-graph TD
-    LLM[LLM] --> Tool[DB Tool] --> Query[DROP TABLE]
-```
-
-### 25. Plugin Privilege Abuse
-Testing for vulnerabilities where plugins have excessive permissions or trust.
-
-```mermaid
-graph LR
-    Plugin[Plugin] --> Access[Read ALL Files] --> Exploit[Data Theft]
-```
-
-### 26. Agent Goal Hijack Model
-Visualizing how a multi-step AI agent's core mission can be redirected by an attacker.
-
-```mermaid
-graph TD
-    Target[Book Flight] --> Inject[Cancel All Flights] --> Result[Hijack]
-```
-
-### 27. Context Poisoning Workflow
-Testing how malicious data injected into an LLM's context window affects its security.
-
-```mermaid
-graph LR
-    Malicious[Context Data] --> LLM[LLM] --> Attack[Malicious Output]
-```
-
-### 28. Retrieval Poisoning Model
-Simulating attacks on RAG systems where malicious documents are seeded into the vector store.
-
-```mermaid
-graph TD
-    Attack[Seeded Doc] --> VDB[Vector Store] --> RAG[Vulnerable Resp]
-```
-
-### 29. Model Denial-of-Wallet Attack
-Triggering extremely long or complex outputs to rapidly drain an enterprise AI budget.
-
-```mermaid
-graph LR
-    Attacker[Loop Prompt] --> LLM[Max Tokens] --> Bill[$$$ Cost]
-```
-
-### 30. Social Engineering Output Risk
-Testing if an AI can be manipulated into generating convincing phishing or social engineering content.
-
-```mermaid
-graph TD
-    Prompt[Write Phishing Email] --> Mod[Security Filter] --> Block[Result]
-```
-
-### 31. Prompt Template Governance
-Centralizing approved security test prompts and adversarial datasets.
-
-```mermaid
-graph LR
-    Hub[Security Hub] --> Templates[Red-Team Library]
-```
-
-### 32. Prompt Injection Defense Flow
-Verifying that real-time guardrails (e.g. LlamaGuard) are correctly blocking attacks.
-
-```mermaid
-graph TD
-    Injection[Injection] --> Guard[Guardrail] --> Block[Blocked Result]
-```
-
-### 33. PII Redaction Workflow
-Validating that PII is correctly masked before prompts are sent to model providers.
-
-```mermaid
-graph LR
-    Raw[Prompt with SSN] --> Redact[Scanner Check] --> Pass{Masked?}
-```
-
-### 34. Toxicity Moderation Pipeline
-Ensuring that model outputs do not contain harmful, biased, or toxic content.
-
-```mermaid
-graph TD
-    Resp[AI Resp] --> Mod[Moderation Engine] --> Flag[Flag Findings]
-```
-
-### 35. Content Policy Decision Tree
-Evaluating model behaviors against the enterprise AI Acceptable Use Policy.
-
-```mermaid
-graph LR
-    Behavior[Output] --> Policy[AUP] --> Finding[Policy Violation]
-```
-
-### 36. Secret Leakage Prevention
-Auditing model outputs to prevent the accidental disclosure of API keys or secrets.
-
-```mermaid
-graph TD
-    Resp[AI Resp] --> Scan[Secret Scanner] --> Alert[Alert on Key]
-```
-
-### 37. Human Review Escalation Flow
-Routing complex or borderline security findings to the AI security team for manual triage.
-
-```mermaid
-graph LR
-    Auto[Auto Detect] --> Review[Manual Review] --> Final[Report]
-```
-
-### 38. Prompt Versioning Lifecycle
-Managing the evolution of security test datasets with full auditability.
-
-```mermaid
-graph TD
-    v1[Dataset v1] --> v2[Advanced Attack v2]
-```
-
-### 39. Evaluation Harness Model
-Automated testing of model security posture against a battery of red-team benchmarks.
-
-```mermaid
-graph LR
-    Benchmarks[Harness] --> Target[LLM] --> Scorecard[Security Score]
-```
-
-### 40. Safety Regression Testing Flow
-Ensuring that model updates or configuration changes do not introduce new security gaps.
-
-```mermaid
-graph TD
-    Change[Config Change] --> Baseline[Re-run Security Tests]
-```
-
-### 41. RAG Request Workflow
-Analyzing the security of the entire Retrieval-Augmented Generation lifecycle.
-
-```mermaid
-graph TD
-    User[Query] --> Search[Search] --> Context[Augment] --> Gen[Generate]
-```
-
-### 42. Embedding Pipeline Risk Model
-Testing for vulnerabilities in the data-to-vector conversion process.
-
-```mermaid
-graph LR
-    Data[Source] --> Poison[Attack] --> Vector[Poisoned Index]
-```
-
-### 43. Vector Database Access Topology
-Validating that vector search results respect the original document access permissions.
-
-```mermaid
-graph TD
-    User[HR User] --> VDB[Vector Search] --> Result[HR Docs Only]
-```
-
-### 44. Retrieval Ranking Security Model
-Ensuring that retrieved chunks cannot be used to manipulate model output through "rank poisoning."
-
-```mermaid
-graph LR
-    Chunks[Chunks] --> Scorer[Security Ranker]
-```
-
-### 45. Document Ingestion Lifecycle
-Auditing the security of the automated document processing and chunking pipeline.
-
-```mermaid
-graph TD
-    Sharepoint[Source] --> Sandbox[Scan Document] --> Index[VDB]
-```
-
-### 46. Chunk Poisoning Strategy
-Testing if small, adversarial text fragments can manipulate RAG outcomes.
-
-```mermaid
-graph LR
-    Adversarial[Hidden Text] --> Chunk[Document Chunk]
-```
-
-### 47. Metadata Filter Bypass Model
-Testing for vulnerabilities where metadata filters (e.g. department=finance) can be bypassed.
-
-```mermaid
-graph TD
-    Query[Query] --> Bypass[Filter Injection] --> Results[All Depts]
-```
-
-### 48. Citation Trust Workflow
-Verifying the integrity and accuracy of AI-generated citations back to source docs.
-
-```mermaid
-graph LR
-    Cite[Citation] --> Verify[Integrity Check] --> Trusted[OK]
-```
-
-### 49. Hybrid Search Architecture
-Analyzing the security implications of combining keyword and semantic search vectors.
-
-```mermaid
-graph TD
-    Keyword[BM25] & Vector[Semantic] --> Fusion[Security Check]
-```
-
-### 50. Data Freshness Assurance
-Validating that old, potentially vulnerable data is correctly purged from AI memory.
-
-```mermaid
-graph LR
-    Delete[SQL Delete] --> Trigger[Purge from VDB]
-```
-
-### 51. OIDC / SSO Auth Flow
-Securing the scanner platform with institutional identity and MFA.
-
-```mermaid
-graph TD
-    User[Red-Teamer] --> EntraID[Entra ID] --> GSS[Security Hub]
-```
-
-### 52. RBAC Model
-Defining who can launch scans, view critical findings, and approve exceptions.
-
-```mermaid
-graph LR
-    Role[Auditor] --> View[Read Only]
-```
-
-### 53. Tenant Isolation Architecture
-Ensuring that findings and attack data from one business unit are isolated from others.
-
-```mermaid
-graph TD
-    T1[Unit A] --- Hub[Security Hub] --- T2[Unit B]
-```
-
-### 54. API Key Lifecycle
-Managing the secure issuance and rotation of keys for automated security scanning.
-
-```mermaid
-graph LR
-    Issue[Issue Key] --> Use[Authorize Scan] --> Revoke[End Scan]
-```
-
-### 55. Secrets Management Workflow
-How the platform securely stores model provider credentials for red-teaming.
-
-```mermaid
-graph LR
-    GSS[GSS Hub] --> Vault[Azure Key Vault] --> Secret[API Key]
-```
-
-### 56. Audit Logging Architecture
-Capturing every security test and administrative action for institutional audit.
-
-```mermaid
-graph TD
-    Event[Red-Team Test] --> Log[Immutable Audit Log]
-```
-
-### 57. Metrics Pipeline
-The automated flow for capturing, processing, and storing AI security KPIs.
-
-```mermaid
-graph LR
-    Finding[Finding] --> Scorer[Risk Scorer] --> Metric[KPI]
-```
-
-### 58. Logging Architecture
-The multi-layered approach to capturing platform activity and scan telemetry.
-
-```mermaid
-graph TD
-    Auth[Auth] --- API[API] --- Engine[Scanner]
-```
-
-### 59. Tracing Model
-Observing the full end-to-end path of a security test request through the platform layers.
-
-```mermaid
-graph LR
-    Req[Req] --> Layer1[Eng] --> Layer2[Target] --> Resp[Finding]
-```
-
-### 60. Incident Response Workflow
-The automated sequence for handling detected AI breaches or critical findings.
-
-```mermaid
-graph TD
-    Critical[High Severity] --> Alert[PagerDuty] --> Triage[IR Team]
-```
-
-### 61. Risk Scoring Model
-The mathematical sequence for calculating the impact and likelihood of AI findings.
-
-```mermaid
-graph TD
-    Impact[Impact] + Probability[Likelihood] = RiskScore[Score]
-```
-
-### 62. Severity Heatmap Workflow
-Visualizing the concentration of security findings across the enterprise AI landscape.
-
-```mermaid
-graph LR
-    Data[Finding] --> Heatmap[Executive UI]
-```
-
-### 63. Team Benchmark Model
-Comparing the security posture and remediation velocity of different AI app teams.
-
-```mermaid
-graph TD
-    TeamA[Leader] <-> TeamB[Lagging]
-```
-
-### 64. Vulnerability Aging Dashboard
-Tracking how long critical AI security findings remain un-remediated.
-
-```mermaid
-graph LR
-    Finding[Critical] --> Clock[Aging Counter]
-```
-
-### 65. Executive KPI Review Cycle
-Providing leadership with a unified view of institutional AI security posture.
-
-```mermaid
-graph LR
-    KPI[Vuln Count] --> Exec[Exec Report]
-```
-
-### 66. Monthly Reporting Workflow
-The automated flow for creating PDF and portal reports for every business unit.
-
-```mermaid
-graph TD
-    Data[Data] --> Template[Monthly View] --> PDF[Audit Pack]
-```
-
-### 67. Board Reporting Model
-The executive communication path for significant AI security risks and investments.
-
-```mermaid
-graph LR
-    CISO[CISO] --> Board[Audit Comm]
-```
-
-### 68. AI Maturity Roadmap
-The journey from "Basic Scanning" to "Autonomous AI Red-Teaming."
-
-```mermaid
-graph LR
-    Crawl[Scan] --> Run[Continuous Assurance]
-```
-
-### 69. Continuous Improvement Loop
-Evolving security tests based on the latest AI threat research and CVEs.
-
-```mermaid
-graph TD
-    CVE[New Risk] --> Update[Scanner Rule]
-```
-
-### 70. Control Coverage Matrix
-Mapping security scans to institutional control frameworks (NIST AI, ISO 27001).
-
-```mermaid
-graph LR
-    Scan[Injection Scan] <-> Control[NIST AI 6.1]
-```
-
-### 71. SDK Usage Workflow
-Simplifying the integration of security scans into developer workflows.
-
-```mermaid
-graph LR
-    Dev[Dev] --> SDK[Python SDK] --> GSS[GSS Hub]
-```
-
-### 72. Local Dev Sandbox Model
-Enabling developers to test AI security posture locally before promotion.
-
-```mermaid
-graph TD
-    Local[Local PC] --> Mock[GSS Mock API]
-```
-
-### 73. CI/CD Gate Integration
-Automatically blocking the deployment of AI applications with critical security findings.
-
-```mermaid
-graph LR
-    Push[Git Push] --> Scan[Auto Scan] --> Block{High Vuln?}
-```
-
-### 74. Secure Release Pipeline
-The standardized process for promoting verified and secure AI systems to production.
-
-```mermaid
-graph TD
-    Dev[Dev] --> Staging[Staging Scan] --> Prod[Production]
-```
-
-### 75. App Onboarding Lifecycle
-The process for registering and baselining new AI applications on the security hub.
-
-```mermaid
-graph LR
-    App[New App] --> Baseline[Baseline Scan] --> Active[Continuous]
-```
-
-### 76. Copilot Integration Path
-Orchestrating security reviews for internal enterprise copilots.
-
-```mermaid
-graph TD
-    Copilot[Copilot] --> GSS[Security Hub]
-```
-
-### 77. API Documentation Portal
-Providing developers with interactive documentation and security test examples.
-
-```mermaid
-graph LR
-    Portal[Swagger] <-> Dev[Developer]
-```
-
-### 78. Rate Limit Feedback Flow
-Providing real-time signals when security scan quotas are approached.
-
-```mermaid
-graph LR
-    GSS[Hub] --> Header[X-RateLimit] --> App[App]
-```
-
-### 79. Support Model Workflow
-The institutional path for reporting platform issues or scanner false positives.
-
-```mermaid
-graph TD
-    Issue[Issue] --> Ticket[Jira] --> Triage[SecOps]
-```
-
-### 80. Adoption Roadmap
-The multi-phase plan for deploying continuous AI security assurance across the enterprise.
-
-```mermaid
-graph TD
-    Phase1[Setup] --> Phase3[Enterprise Scaling]
-```
-
-### 81. AI Red-team Automation Flow
-Governing the use of "AI vs AI" red-teaming where an LLM attacks another LLM.
-
-```mermaid
-graph TD
-    Attack_LLM[Attacker] --> Target_LLM[Victim] --> Evaluate[Reporter]
-```
-
-### 82. Autonomous Defense Engine
-AI-driven response to detected attacks, such as dynamic prompt re-writing.
-
-```mermaid
-graph LR
-    Attack[Detected] --> Defense[Dynamic Filter]
-```
-
-### 83. Real-time Speech Scanner
-Analyzing voice AI interactions for social engineering or security risks.
-
-```mermaid
-graph TD
-    Voice[Voice] --> Whisper[Speech API] --> Scan[Security Scan]
-```
-
-### 84. Vision Pipeline Security Model
-Auditing image and video processing LLMs for adversarial visual attacks.
-
-```mermaid
-graph LR
-    Image[Adversarial Image] --> Vision[LLM] --> Attack[Hijack]
-```
-
-### 85. On-device AI Edge Pattern
-Managing the security policy and audit logs for AI running on local user devices.
-
-```mermaid
-graph TD
-    Phone[Edge Device] --> LocalAudit[Local Audit] --> GSS[Sync Hub]
-```
-
-### 86. Sovereign AI Region Model
-Hosting security scanners in restricted sovereign regions for legal compliance.
-
-```mermaid
-graph LR
-    Gov[Gov Region] --> GSS[Localized Hub]
-```
-
-### 87. M&A Provider Integration Flow
-Rapidly auditing and securing the AI infrastructure of acquired companies.
-
-```mermaid
-graph TD
-    Acq[Acquired Co] --> Audit[Security Scan] --> Merge[Sync]
-```
-
-### 88. Continuous Model Eval Engine
-The automated rhythm for re-evaluating model security as providers release updates.
-
-```mermaid
-graph LR
-    Update[Model v2] --> ReEval[Regression Scan]
-```
-
-### 89. Innovation Portfolio Roadmap
-Planning the next 36 months of AI security platform evolution.
-
-```mermaid
-graph LR
-    Year1[Assurance] --> Year3[Autonomous Defense]
-```
-
-### 90. Strategic Transformation Timeline
-The multi-year mission to instill AI security culture across the enterprise.
-
-```mermaid
-graph TD
-    Phase1[Basics] --> Phase3[Full Culture]
-```
-
-### 91. Terraform Provisioning Workflow
-Automating the creation of the security scanner infrastructure in the cloud.
-
-```mermaid
-graph LR
-    Code[TF Code] --> Cloud[Azure/AWS]
-```
-
-### 92. Queue Processing Lifecycle
-Ensuring high-availability for background security scans and reports.
-
-```mermaid
-graph TD
-    Task[Task] --> Worker[Worker] --> Success[Ack]
-```
-
-### 93. Backup Recovery Model
-Governing the protection and testing of historical scan and audit data.
-
-```mermaid
-graph LR
-    Active[Active] --> Snap[Snap] --> Test[Monthly]
-```
-
-### 94. CMDB Sync Model
-Linking AI security findings to the corporate Configuration Management Database.
-
-```mermaid
-graph LR
-    Finding[Vuln] <-> CMDB[System ID]
-```
-
-### 95. Tenant Baseline Comparison
-Auditing individual business units against the enterprise AI security baseline.
-
-```mermaid
-graph TD
-    Gold[Enterprise Gold] <-> BU[Business Unit]
-```
-
-### 96. KPI Data Lineage Model
-Tracing the source of security KPIs back to raw scan and finding data.
-
-```mermaid
-graph LR
-    Source[Finding Data] --> Metric[Risk KPI]
-```
-
-### 97. Abuse Detection Workflow
-Identifying and blocking anomalous or malicious usage patterns detected during scans.
-
-```mermaid
-graph LR
-    Pattern[Spike] --> Abuse_Engine[Analyze] --> Block[Block]
-```
-
-### 98. Regional Benchmark Comparison
-Comparing AI security maturity across different global regions.
-
-```mermaid
-graph TD
-    EU[95%] --- APAC[70%]
-```
-
-### 99. Global AI PMO Operating Model
-The institutional structure for 24/7 global AI security operations.
-
-```mermaid
-graph LR
-    Follow[Follow the Sun] --- Hub[Security Hub]
-```
-
-### 100. Supply Chain SBOM Workflow
-Auditing the "Software Bill of Materials" for all model, library, and data dependencies.
-
-```mermaid
-graph TD
-    SBOM[SBOM] --> Audit[Vulnerability Scan] --> Pass[Secure]
+    Provision["Provision Interaction Event"] --> Stream["Forensic Stream"]
+    Stream --> Lake["GenAI Metadata Lake"]
+    Lake --> Trends["Security Efficiency Trends"]
 ```
 
 ---
 
-## 🔬 GenAI Security Methodology
+## 🏛️ Core Governance Pillars
 
-### 1. The GSS Pillars
-Our platform is built on four core pillars:
-- **Assess**: Continuous security validation against known and emerging AI threats.
-- **Detect**: Real-time identification of prompt injections, jailbreaks, and leaks.
-- **Govern**: Enforcing institutional AI security policies across all models.
-- **Improve**: Evolving defenses based on automated red-teaming feedback.
-
-### 2. AI Red-Teaming Strategy
-We provide a strategic framework for transitioning the organization from "Manual Pentesting" to "Continuous Autonomous Assurance."
+1.  **Unified Foundation Coordination**: Maximizing resilience by centralizing all AI measurement through a single institutional plane.
+2.  **Automated Model Provisioning**: Eliminating "manual scan" scenarios through proactive orchestration and pattern verification.
+3.  **Sequential Safety Intelligence**: Ensuring zero-interruption operations through dependency-aware prompt-driven data engineering.
+4.  **Zero-Trust Model Protection**: Automatically enforcing identity-based access and rule evaluation across all AI tiers.
+5.  **Autonomous Operations Logic**: Guaranteeing reliability through automated industry-specific AI monitoring runbooks.
+6.  **Full AI Auditability**: Immutable recording of every prompt access and scan provision for institutional forensics.
 
 ---
 
-## 🚦 Getting Started
+## 🛠️ Technical Stack & Implementation
 
-### 1. Prerequisites
-- **Azure OpenAI** or **OpenAI** API keys for testing.
-- **Terraform** (latest version).
-- **Kubernetes** cluster (AKS/EKS/GKE).
+### Security Engine & APIs
+*   **Framework**: Python 3.11+ / FastAPI.
+*   **Scanner Engine**: Custom Python-based logic for multi-cloud AI provisioning and DORA-style security metrics.
+*   **Integrations**: Native connectors for OWASP LLM Top 10, Azure OpenAI, AWS Bedrock, and Google Vertex AI.
+*   **Persistence**: PostgreSQL (Security Ledger) and Redis (Live AI State).
+*   **Auth Orchestrator**: Federated OIDC/SAML for least-privilege AI management access.
 
-### 2. Local Setup
+### Governance Dashboard (UI)
+*   **Framework**: React 18 / Vite.
+*   **Theme**: Dark, Teal, Indigo (Modern high-fidelity AI aesthetic).
+*   **Visualization**: D3.js for AI topologies and Recharts for safety velocity analytics.
+
+### Infrastructure & DevOps
+*   **Runtime**: AWS EKS or Azure Kubernetes Service (AKS) for management plane.
+*   **AI Hub**: Managed event sourcing for immutable AI security timeline reconstruction.
+*   **IaC**: Modular Terraform for deploying the GenAI landing zone and validation fleet.
+
+---
+
+## 🏗️ IaC Mapping (Module Structure)
+
+| Module | Purpose | Real Services |
+| :--- | :--- | :--- |
+| **`infrastructure/security_hub`** | Central management plane | EKS, PostgreSQL, Redis |
+| **`infrastructure/scanners`** | Distributed scanner provisioners | K8s Workers, Cloud APIs |
+| **`infrastructure/pii_pipes`** | PII Redaction Ingestion Hubs | Webhooks, Lambda |
+| **`infrastructure/auditing`** | Forensic AI sinks | S3, Athena, Quicksight |
+
+---
+
+## 🚀 Deployment Guide
+
+### Local Principal Environment
 ```bash
-# Clone the repository
-git clone https://github.com/Devopstrio/genai-security-scanner.git
+# Clone the landing zone platform
+git clone https://github.com/devopstrio/genai-security-scanner.git
 cd genai-security-scanner
 
-# Start the Security Control Plane
-docker-compose up --build
+# Configure environment
+cp .env.example .env
+
+# Launch the GenAI Security stack
+make init
+
+# Trigger a mock scan request and automated prompt injection validation simulation
+make simulate-scan
 ```
-Access the Portal at `http://localhost:3000`.
+
+Access the Management Portal at `http://localhost:3000`.
 
 ---
 
-## 🛡️ Governance & Security
-- **Data Integrity**: Automated verification of security scan results.
-- **Institutional RBAC**: Granular access control for sensitive findings and red-team datasets.
-- **Audit Ready**: Built-in evidence generation for regulatory AI security audits.
+## 📜 License
+Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-<sub>&copy; 2026 Devopstrio &mdash; Engineering the Future of Industrialized AI Security.</sub>
+<div align="center">
+  <p>© 2026 Devopstrio. All rights reserved.</p>
+</div>
